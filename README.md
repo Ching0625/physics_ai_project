@@ -1,13 +1,10 @@
 # 帶電粒子平行板電場偏轉模擬實驗室
 
-此專案包含互動式模擬網站、模擬實驗 CSV 資料與 JASP 分析專案。
+互動模擬網站與實驗分析檔案。
 
-## 內容
+- [開啟互動實驗室](https://ching0625.github.io/physics_ai_project/)
+- `index.html`：帶電粒子偏轉互動模擬器。
+- `physics_experiment.csv`：模擬實驗資料。
+- `physics_experiment.jasp`：JASP 統計分析專案。
 
-- `index.html`：互動式模擬實驗室，可直接用瀏覽器開啟。
-- `physics_experiment.csv`：實驗資料表。
-- `physics_experiment.jasp`：JASP 分析專案。
-
-## GitHub Pages
-
-啟用 GitHub Pages，來源選擇 `main` 分支的根目錄，即可發布 `index.html` 為互動網站。
+GitHub Actions 會在每次更新 `main` 分支時部署網站至 GitHub Pages。
